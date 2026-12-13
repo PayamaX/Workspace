@@ -1,10 +1,10 @@
 {
   "folders": [
-    { "name": "PayamaX", "path": "." },
     { "name": "api", "path": "./api-pax" },
     { "name": "admin", "path": "./admin-pax" },
     { "name": "svc", "path": "./svc-pax" },
-    { "name": "app", "path": "./app-pax" }
+    { "name": "app", "path": "./app-pax" },
+    { "name": "ws", "path": "." }
   ],
   "settings": {
     "editor.formatOnSave": true,
