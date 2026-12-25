@@ -17,6 +17,6 @@
 	url = git@github.com:PayamaX/svc.git
 	ignore = all
 [submodule "admin"]
-	path = amn-px
+	path = amn-pax
 	url = git@github.com:PayamaX/amn.git
 	ignore = all
