@@ -14,9 +14,9 @@
 	ignore = all
 [submodule "services"]
 	path = svc-pax
-	url = git@github.com:PayamaX/services.git
+	url = git@github.com:PayamaX/svc.git
 	ignore = all
 [submodule "admin"]
-	path = admin-pax
-	url = git@github.com:PayamaX/admin.git
+	path = amn-px
+	url = git@github.com:PayamaX/amn.git
 	ignore = all
