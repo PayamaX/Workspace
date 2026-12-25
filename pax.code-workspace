@@ -1,7 +1,7 @@
 {
   "folders": [
     { "name": "api", "path": "./api-pax" },
-    { "name": "admin", "path": "./admin-pax" },
+    { "name": "amn", "path": "./amn-pax" },
     { "name": "svc", "path": "./svc-pax" },
     { "name": "app", "path": "./app-pax" },
     { "name": "ws", "path": "." }
