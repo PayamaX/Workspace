@@ -20,3 +20,7 @@
 	path = amn-pax
 	url = git@github.com:PayamaX/amn.git
 	ignore = all
+[submodule "www"]
+	path = www-pax
+	url = https://github.com/PayamaX/www.git
+	branch = main
